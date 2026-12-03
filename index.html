@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下載 EHS企業健康管理 App</title>
+<script>
+  (function () {
+    var IOS_URL = "https://apps.apple.com/tw/app/id1442193187";
+    var ANDROID_URL = "https://play.google.com/store/apps/details?id=com.cht.app.phr";
+    var ua = navigator.userAgent || "";
+    var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+                (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1); // iPadOS 會顯示成 Mac
+    var isAndroid = /Android/i.test(ua);
+    if (isIOS) location.replace(IOS_URL);
+    else if (isAndroid) location.replace(ANDROID_URL);
+  })();
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    background: #f4f6f8; color: #222; padding: 24px;
+  }
+  .card {
+    background: #fff; border-radius: 16px; padding: 32px 24px; max-width: 360px; width: 100%;
+    text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,.06);
+  }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  p { font-size: 14px; color: #666; margin: 0 0 24px; line-height: 1.6; }
+  a.btn {
+    display: block; padding: 14px; border-radius: 10px; text-decoration: none;
+    font-size: 16px; font-weight: 600; margin-bottom: 12px; color: #fff;
+  }
+  .ios { background: #111; }
+  .android { background: #01875f; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>EHS企業健康管理</h1>
+    <p>正在前往下載頁面…<br>如果沒有自動跳轉，請點選下方按鈕。</p>
+    <a class="btn ios" href="https://apps.apple.com/tw/app/id1442193187">App Store 下載</a>
+    <a class="btn android" href="https://play.google.com/store/apps/details?id=com.cht.app.phr">Google Play 下載</a>
+  </div>
+</body>
+</html>
